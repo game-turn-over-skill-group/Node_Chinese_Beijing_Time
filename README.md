@@ -1,13 +1,14 @@
 
 
-node.js 汉化使用 北京时间
+## node.js 汉化使用 北京时间
 
 
 使用方法：
-把node.cmd和node-global-time-hook.js放到node.exe目录下(安装目录)
+##### 把 node.cmd 和 node-global-time-hook.js 放到 node.exe 目录下(安装目录)
 
 
 例子1（bittorrent-tracker.cmd）：
+```cmd
 @ECHO off
 GOTO start
 :find_dp0
@@ -25,12 +26,13 @@ IF EXIST "%dp0%\node.exe" (
 )
 
 endlocal & call "%~dp0node.cmd" "%dp0%\node_modules\bittorrent-tracker\bin\cmd.js" %*
-
+```
 
 例子2（lproxy.cmd）：
+```cmd
 @echo off
 E:\nodejs\node.cmd E:\Github\LocalProxy\proxy-server.js
-
+```
 
 
 
